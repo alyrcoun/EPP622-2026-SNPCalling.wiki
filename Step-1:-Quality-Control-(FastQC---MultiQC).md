@@ -22,7 +22,8 @@ cd test2```
 
 Symbolically link provided files.
 
-```nano link_data.sh
+```bash
+nano link_data.sh
 
 for file in /lustre/isaac24/proj/UTK0505/test2/ref/*fastq.gz
 do
@@ -32,7 +33,8 @@ done
 ```
 Now run it.
 
-```bash link_data.sh
+```bash
+bash link_data.sh
 ls -la
 ```
 
@@ -40,11 +42,17 @@ ls -la
 
 ### Commands
 
-Comments 
+Make sure you have miniconda downloaded. 
 
 ```
-commands
+conda activate snps
 ```
+###FastQC
+
+Fastqc lets us look at the quality of our reads.
+
+```
+cd /lustre/isaac24/proj/UTK0505/alyrcoun/test2
 
 MultiQC gives a rounded number for total reads and does not report total bases per sample. To find out those numbers use this:
 
