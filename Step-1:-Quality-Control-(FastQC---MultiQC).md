@@ -1,4 +1,4 @@
-# Lab Notebook Wiki - Template
+# Lab Notebook Wiki - Template for Test2 SNP Calling
 
 **Instructions:**Copy each the template to your own github wiki. You are welcome to break into multiple pages if that makes it easier for you, just keep all the sections.
 
@@ -14,15 +14,26 @@ Repository URL: https://github.com/alyrcoun/EPP622-2026-SNPCalling/
 
 ## Setup
 
-Create directory and symbolically link provided files.
+Create directory.
 
 ```bash
 mkdir test2
+cd test2```
+
+Symbolically link provided files.
+
+```nano link_data.sh
+
 for file in /lustre/isaac24/proj/UTK0505/test2/ref/*fastq.gz
 do
         echo $file
         ln -s $file .
 done
+```
+Now run it.
+
+```bash link_data.sh
+ls -la
 ```
 
 ## Step 1: Quality Control (FastQC + MultiQC)
