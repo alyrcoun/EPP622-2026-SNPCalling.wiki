@@ -10,14 +10,19 @@ Your Name: Alyssa Counce
 
 Server: Sphinx
 
-Repository URL: https://github.com/alyrcoun/EPP622-2026-Test2/
+Repository URL: https://github.com/alyrcoun/EPP622-2026-SNPCalling/
 
 ## Setup
 
 Create directory and symbolically link provided files.
 
 ```bash
-commands
+mkdir test2
+for file in /lustre/isaac24/proj/UTK0505/test2/ref/*fastq.gz
+do
+        echo $file
+        ln -s $file .
+done
 ```
 
 ## Step 1: Quality Control (FastQC + MultiQC)
