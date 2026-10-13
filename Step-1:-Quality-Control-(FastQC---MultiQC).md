@@ -18,7 +18,8 @@ Create directory.
 
 ```bash
 mkdir test2
-cd test2```
+cd test2
+```
 
 Symbolically link provided files.
 
