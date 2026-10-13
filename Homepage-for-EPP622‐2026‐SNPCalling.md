@@ -7,7 +7,8 @@ Install miniconda. Skip this step if it is already installed.
 Make sure your SCRATCHDIR variable is set to the isaac24 scratch location in your ~/.bashrc. Using nano, add these lines to your ~/.bashrc file (at the end or anywhere is fine):
 
 ```# add to your ~/.bashrc
-export SCRATCHDIR="/lustre/isaac24/scratch/<your_netid>"```
+export SCRATCHDIR="/lustre/isaac24/scratch/<your_netid>"
+```
 
 Then run this on the command line (do NOT put in your .bashrc):
 
