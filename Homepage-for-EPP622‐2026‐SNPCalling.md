@@ -33,8 +33,8 @@ source ~/.bashrc
 ```
 Close and reopen a new terminal. Check that everything is working with
 
-```conda list
-```
+```conda list```
+
 Helpful resource:
 [Getting Started with Conda](https://docs.conda.io/projects/conda/en/latest/user-guide/getting-started.html)
 
