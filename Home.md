@@ -1,6 +1,6 @@
 Welcome to the EPP622-2026-SNP Calling wiki!
 
-*BEFORE YOU START*
+**BEFORE YOU START**
 
 Install miniconda. Skip this step if it is already installed.
 
