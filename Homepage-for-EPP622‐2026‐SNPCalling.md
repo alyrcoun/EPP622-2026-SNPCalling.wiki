@@ -13,7 +13,8 @@ export SCRATCHDIR="/lustre/isaac24/scratch/<your_netid>"
 Then run this on the command line (do NOT put in your .bashrc):
 
 ```source ~/.bashrc
-echo $SCRATCHDIR```
+echo $SCRATCHDIR
+```
 
 Don't try to move on until that last command - echo $SCRATCHDIR - returns /lustre/isaac24/scratch/<your username here>
 
@@ -28,7 +29,8 @@ conda config --add channels defaults
 conda config --add channels bioconda
 conda config --add channels conda-forge
 $SCRATCHDIR/miniconda3/bin/conda init
-source ~/.bashrc```
+source ~/.bashrc
+```
 
 Close and reopen a new terminal. Check that everything is working with
 
@@ -40,21 +42,26 @@ Helpful resource:
 ##Essential Conda Command List (and installing software)
 Create a new environment (may need to answer "a" for accept and "y" for yes to a few things)
 
-```conda create --name snps``` 
+```conda create --name snps
+``` 
 List all environments:
 
-```conda env list```
+```conda env list
+```
 Activate an environment
 
-```conda activate snps```
+```conda activate snps
+```
 Deactivate the current environment (then reactivate so we can do installs)
 
 ```conda deactivate
-conda activate snps```
+conda activate snps
+```
 
 Install packages (will need to answer "y" for yes to the install and this will take a few minutes)
 
 ```conda install bioconda::fastqc bioconda::multiqc bioconda::bwa-mem2 bioconda::fastp bioconda::samtools``` 
 List installed packages in the active environment
 
-```conda list```
+```conda list
+```
