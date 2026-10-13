@@ -1,6 +1,6 @@
 Welcome to the EPP622-2026-SNP Calling wiki!
 
-##BEFORE YOU START
+*BEFORE YOU START*
 
 Install miniconda. Skip this step if it is already installed.
 
@@ -31,15 +31,14 @@ conda config --add channels conda-forge
 $SCRATCHDIR/miniconda3/bin/conda init
 source ~/.bashrc
 ```
-
 Close and reopen a new terminal. Check that everything is working with
 
-```conda list```
-
+```conda list
+```
 Helpful resource:
 [Getting Started with Conda](https://docs.conda.io/projects/conda/en/latest/user-guide/getting-started.html)
 
-##Essential Conda Command List (and installing software)
+Essential Conda Command List (and installing software)
 Create a new environment (may need to answer "a" for accept and "y" for yes to a few things)
 
 ```conda create --name snps
@@ -63,5 +62,5 @@ Install packages (will need to answer "y" for yes to the install and this will t
 ```conda install bioconda::fastqc bioconda::multiqc bioconda::bwa-mem2 bioconda::fastp bioconda::samtools``` 
 List installed packages in the active environment
 
-```conda list
+conda list
 ```
