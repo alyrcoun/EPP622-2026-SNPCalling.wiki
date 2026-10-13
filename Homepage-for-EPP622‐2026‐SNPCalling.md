@@ -41,12 +41,12 @@ Helpful resource:
 Essential Conda Command List (and installing software)
 Create a new environment (may need to answer "a" for accept and "y" for yes to a few things)
 
-```conda create --name snps
-``` 
+```conda create --name snps``` 
+
 List all environments:
 
-```conda env list
-```
+```conda env list```
+
 Activate an environment
 
 ```conda activate snps
