@@ -51,11 +51,6 @@ Activate an environment
 
 ```conda activate snps
 ```
-Deactivate the current environment (then reactivate so we can do installs)
-
-```conda deactivate
-conda activate snps
-```
 
 Install packages (will need to answer "y" for yes to the install and this will take a few minutes)
 
