@@ -53,10 +53,14 @@ ls -la
 ```
 Automate running FastQC on all read files without typing commands.
 ```bash
-# Loop over each compressed FASTQ file in the directory. Run FastQC to compute per-base quality scores, GC content, and adapter content 
-for file in *fastq.gz: do
-    fastqc -t 2 
+# Loop over each compressed FASTQ file in the directory. Run FastQC to compute per-base quality scores, GC content, and adapter content (fastqc -t 2 allocates 2 multi-threading threads to speed up execution!) 
+for file in *fastq.gz; do
+    fastqc -t 2 "$file"
+done
+```
+OR
 Save time using MultiQC. 
+
 MultiQC gives a rounded number for total reads and does not report total bases per sample. To find out those numbers use this:
 ```bash
 for f in *.fastq.gz; do
