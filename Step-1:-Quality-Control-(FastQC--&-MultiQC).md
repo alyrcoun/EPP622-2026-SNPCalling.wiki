@@ -52,14 +52,10 @@ bash link_data.sh
 ls -la
 ```
 
+#### Save time using MultiQC. 
+#### MultiQC gives a rounded number for total reads and does not report total bases per sample. To find out those numbers use this:
 
-
-
-
-
-MultiQC gives a rounded number for total reads and does not report total bases per sample. To find out those numbers use this:
-
-```
+```bash
 for f in *.fastq.gz; do
   echo -ne "$f\t"
   zcat "$f" | awk 'NR%4==2{r++; b+=length($0)} END{printf "%d\t%d\t%.1f\n", r, b, b/r}'
