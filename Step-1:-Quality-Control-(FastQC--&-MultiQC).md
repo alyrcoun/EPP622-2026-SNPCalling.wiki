@@ -6,7 +6,7 @@ Server: Sphinx
 
 Repository URL: https://github.com/alyrcoun/EPP622-2026-SNPCalling/
 
-## Setup
+# Setup
 
 # Make sure you have miniconda downloaded and activate snps. 
 ```bash
