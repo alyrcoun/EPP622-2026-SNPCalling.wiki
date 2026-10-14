@@ -6,19 +6,17 @@ Server: Sphinx
 
 Repository URL: https://github.com/alyrcoun/EPP622-2026-SNPCalling/
 
-# Setup
+## Setup
 
-# Make sure you have miniconda downloaded and activate snps. 
+### Make sure you have miniconda downloaded and activate snps. 
 ```bash
 conda activate snps
 ```
-
 ```bash
 # Navigate to project directory
 cd /lustre/isaac24/proj/UTK0505/alyrcoun/epp_622
 
 # Create directory for test2.
-
 ```bash
 mkdir test2
 cd test2
@@ -26,7 +24,6 @@ cd test2
 
 ## Objective
 Running FastQC to assess quality of the raw data for samples A, B, C, D.
-
 ```bash
 # Create directories for each analysis to keep raw data and separate analyses organized.
 mkdir -p test2_analyses/fastqc_results \
