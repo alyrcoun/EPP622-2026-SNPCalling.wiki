@@ -61,7 +61,8 @@ done
 OR
 Save time using MultiQC. It aggregates all individual FastQC HTML and zip output reports into a single summary report. (multiqc -o outputs the combined report into the current directory)
 ```bash
-
+multiqc -o .
+```
 MultiQC gives a rounded number for total reads and does not report total bases per sample. To find out those numbers use this:
 ```bash
 for f in *.fastq.gz; do
