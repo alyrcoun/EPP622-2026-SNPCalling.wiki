@@ -1,7 +1,5 @@
 # Lab Notebook Wiki - Test2 SNP Calling
 
-**Each command needs a comment.** What are you running and why? No need to be too long, but something like "Running FastQC to check the quality of the reads."
-
 Your Name: Alyssa Counce
 
 Server: Sphinx
@@ -10,19 +8,27 @@ Repository URL: https://github.com/alyrcoun/EPP622-2026-SNPCalling/
 
 ## Setup
 
-Create directory.
+```bash
+# Navigate to project directory
+cd /lustre/isaac24/proj/UTK0505/alyrcoun
+
+# Create directory for test2.
 
 ```bash
 mkdir test2
 cd test2
 ```
 
+## Objective
+Running FastQC to assess quality of the raw data for samples A, B, C, D.
+
+
 Symbolically link provided files.
 
 ```bash
 nano link_data.sh
 
-for file in /lustre/isaac24/proj/UTK0505/test2/ref/*fastq.gz
+for file in /lustre/isaac24/proj/UTK0505/test2/reads/*fastq.gz
 do
         echo $file
         ln -s $file .
