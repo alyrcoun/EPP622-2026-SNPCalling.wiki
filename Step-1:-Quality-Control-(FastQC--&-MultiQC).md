@@ -12,11 +12,12 @@ Repository URL: https://github.com/alyrcoun/EPP622-2026-SNPCalling/
 ```bash
 conda activate snps
 ```
+#### Navigate to project directory
 ```bash
-# Navigate to project directory
 cd /lustre/isaac24/proj/UTK0505/alyrcoun/epp_622
-
-# Create directory for test2.
+```
+```bash
+#### Create directory for test2.
 mkdir test2
 cd test2
 ```
