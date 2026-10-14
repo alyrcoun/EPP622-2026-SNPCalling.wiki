@@ -10,7 +10,7 @@ Repository URL: https://github.com/alyrcoun/EPP622-2026-SNPCalling/
 
 ```bash
 # Navigate to project directory
-cd /lustre/isaac24/proj/UTK0505/alyrcoun
+cd /lustre/isaac24/proj/UTK0505/alyrcoun/epp_622
 
 # Create directory for test2.
 
@@ -22,6 +22,14 @@ cd test2
 ## Objective
 Running FastQC to assess quality of the raw data for samples A, B, C, D.
 
+```bash
+# Create directories for each analysis to keep raw data and separate analyses organized.
+mkdir -p test2_analyses/fastqc_results \
+         test2_analyses/fastp_results \
+         test2_analyses/bwamem2_results \
+         test2_analyses/bcftools_results \
+         test2_analyses/eval 
+```
 
 Symbolically link provided files.
 
