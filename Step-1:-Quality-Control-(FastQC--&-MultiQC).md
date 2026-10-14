@@ -8,8 +8,8 @@ Repository URL: https://github.com/alyrcoun/EPP622-2026-SNPCalling/
 
 ## Setup
 
+# NOTE: Make sure you have miniconda downloaded and activate snps. 
 ```bash
-# Make sure you have miniconda downloaded and activate snps. 
 conda activate snps
 ```
 ```bash
