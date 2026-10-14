@@ -29,11 +29,12 @@ mkdir -p test2_analyses/fastqc_results \
          test2_analyses/bwamem2_results \
          test2_analyses/bcftools_results \
          test2_analyses/eval 
-```
 
-Symbolically link provided files.
+# Navigate into FastQC direcory
+cd test2_analyses/fastqc_results
 
-```bash
+# Symbolically link the raw FASTQ files. This saves disk space and prevents accidentally editing or deleting OG raw data.
+
 nano link_data.sh
 
 for file in /lustre/isaac24/proj/UTK0505/test2/reads/*fastq.gz
@@ -42,8 +43,7 @@ do
         ln -s $file .
 done
 ```
-Now run it.
-
+Now run it and check if it worked.
 ```bash
 bash link_data.sh
 ls -la
