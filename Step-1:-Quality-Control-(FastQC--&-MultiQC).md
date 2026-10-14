@@ -16,8 +16,9 @@ conda activate snps
 ```bash
 cd /lustre/isaac24/proj/UTK0505/alyrcoun/epp_622
 ```
-```bash
+
 #### Create directory for test2.
+```bash
 mkdir test2
 cd test2
 ```
