@@ -1,8 +1,4 @@
-# Lab Notebook Wiki - Template for Test2 SNP Calling
-
-**Instructions:**Copy each the template to your own github wiki. You are welcome to break into multiple pages if that makes it easier for you, just keep all the sections.
-
-**Every command must be copy-pasteable and complete.** Not `ran fastp on the samples`. The actual command, with the actual arguments, in a formatted code block.
+# Lab Notebook Wiki - Test2 SNP Calling
 
 **Each command needs a comment.** What are you running and why? No need to be too long, but something like "Running FastQC to check the quality of the reads."
 
