@@ -85,8 +85,8 @@ For each sample, report R1 + R2.
 
 | Sample | Total reads | Total bases | Quality issues? |
 | --- | --- | --- | --- |
-| A |804650+804650|120697500+120697500\     |None: Q-score > 30, normal GC 38%|
-| B |160930+160930|24139500+24139500\- |Low coverage: 20% of standard read count\ |
-| C | 804650+804650\ | 120697500+120697500\ |Adapter contamination (~35%) and PolyG (GC shift to 50-55%) \ |
-| D |804650 +804650\ |120697500+120697500 \ | \ Low Quality (Phred score drops below 15 toward 3' ends) |
+| A |804650+804650|120697500+120697500     |None: Q-score > 30, normal GC 38%|
+| B |160930+160930|24139500+24139500 |Low coverage: 20% of standard read count |
+| C | 804650+804650 | 120697500+120697500 |Adapter contamination (~35%) and PolyG (GC shift to 50-55%) |
+| D |804650 +804650 |120697500+120697500 | Low Quality (Phred score drops below 15 toward 3' ends) |
 
