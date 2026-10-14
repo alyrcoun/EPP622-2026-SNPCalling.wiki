@@ -8,6 +8,11 @@ Repository URL: https://github.com/alyrcoun/EPP622-2026-SNPCalling/
 
 ## Setup
 
+# Make sure you have miniconda downloaded and activate snps. 
+```bash
+conda activate snps
+```
+
 ```bash
 # Navigate to project directory
 cd /lustre/isaac24/proj/UTK0505/alyrcoun/epp_622
@@ -49,21 +54,10 @@ bash link_data.sh
 ls -la
 ```
 
-## Step 1: Quality Control (FastQC + MultiQC)
 
-### Commands
 
-Make sure you have miniconda downloaded. 
 
-```
-conda activate snps
-```
-###FastQC
 
-Fastqc lets us look at the quality of our reads.
-
-```
-cd /lustre/isaac24/proj/UTK0505/alyrcoun/test2
 
 MultiQC gives a rounded number for total reads and does not report total bases per sample. To find out those numbers use this:
 
