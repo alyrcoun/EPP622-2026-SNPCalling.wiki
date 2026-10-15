@@ -8,7 +8,7 @@ Sample C showed ~35% Illumina adapter contamination and elevated GC content.
 Sample D's Phred quality scores dropped below Q15 toward 3' ends
 
 ## FASTP 
-Run 'fastp' across all samples to ensure read quality is fixed beofre downstream mapping. Trim adapter sequences, remove low-quality bases, and eliminate poly-G artifacts before aligning reads. 
+Run `fastp` across all samples to ensure read quality is fixed before downstream mapping. Trim adapter sequences, remove low-quality bases, and eliminate poly-G artifacts before aligning reads. 
 
 ```bash
 # Navigate to fastp directory.
@@ -20,7 +20,7 @@ ln -s ../../raw_data_test2/*gz .
 # Make a directory for trimmed results.
 mkdir fastp_trimmed
 ```
-If you want, look at the '.fastq.gz' files using 'zcat' to verify their formatting without having to manually extract or uncompress it to disk first.
+If you want, look at the '.fastq.gz' files using `zcat` to verify their formatting without having to manually extract or uncompress it to disk first.
 ```bash
 # zcat is a command-line utility used to view uncompressed contents of compressed (.gz) files
 zcat Sample_A_R1.fastq.gz | head -n 16
@@ -57,7 +57,7 @@ Now let's run all the samples!
  Build a `run_fastp.sh` script. You can build it in steps to verify paths before executing jobs.
 
  Step 1: Testing Basename Extraction and Variable Paths
- Start simple by iterating over all Read 1 files. Use 'sed' to strip file extensions. This tells us if paths and sample basenames are correct.
+ Start simple by iterating over all Read 1 files. Use `sed` to strip file extensions. This tells us if paths and sample basenames are correct.
 ```bash
 ## Test 1 - Test loop and check basename extraction. 
 # Create a 'run_fastp.sh' script 
@@ -77,11 +77,11 @@ done
 bash run1_fastp.sh
 ```
 Step 2: Dry Run
-Construct the entire 'fastp' command. 
+Construct the entire `fastp` command. 
 ```bash
 ## Test 2 - Print out fastp commands as a dry run to check out the generated command string and parameters before execution 
 
-# Write the full 'fastp' command inside an 'echo' statement with with `xargs basename` to verify variable expansion without running the actual program
+# Write the full `fastp` command inside an `echo` statement with with `xargs basename` to verify variable expansion without running the actual program
 nano run2_fastp.sh
 # Nano Script for Run 2:
 for R1 in ../../raw_data_test2/*_R1.fastq.gz
@@ -107,7 +107,7 @@ bash run2_fastp.sh
 ```
 
 Step 3: Full Execution - Final Script
-Once variable names and paths are confirmed, remove 'echo' statement to run 'fastp' on all samples
+Once variable names and paths are confirmed, remove `echo` statement to run `fastp` on all samples
 ```bash
 # You can scrap the other run_fastp.sh scripts, but I am not since I used run1 and run2 in my example steps.
 nano run_fastp.sh
@@ -137,8 +137,8 @@ bash run_fastp.sh
 ```
 
 ## Post-trimming validation with FastQC 
-Compare read quality pre and post trimming by running 'FastQC' directly on the trimmed `.fastq.gz` files in `fastp_trimmed/`
-After this, we will aggregate them with `MultiQC`
+Compare read quality pre and post trimming by running FastQC directly on the trimmed `.fastq.gz` files in `fastp_trimmed/`
+After this, we will aggregate them with MultiQC
 ```bash
 # Create a directory for the trimmed FastQC results
 mkdir -p trimmed_fastqc
