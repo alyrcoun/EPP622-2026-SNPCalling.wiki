@@ -1,4 +1,4 @@
-## Variant Calling and Filtering with `bcftools`
+## Variant Calling with `bcftools`
 
 ### Analysis Overview
 Now that all four sample read sets are aligned to the *S. cerevisiae* reference genome, we will perform multi-sample joint variant calling. Rather than calling variants on each sample individually, giving all BAM files to `bcftools` together allows the caller to leverage population-level information across samples, increasing sensitivity at low-coverage loci.
