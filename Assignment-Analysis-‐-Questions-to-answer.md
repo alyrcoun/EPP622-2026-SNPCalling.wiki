@@ -8,24 +8,24 @@ How did samples differ from each other in read count versus in read quality? Why
 > Pick **two false negatives** and **two false positives**, from any sample. For each, tell me the sample, tell me the chromosome and coordinate location, put in a screenshot of IGV or JBrowse, and explain the specific cause of the FN or FP call.
     Sample - Chromosome (NCBI): coordinate location
 
->>> Sample A - False Positive - NC001135.5:82150 - colored by Mapping Quality ('MQ<20')
+Sample A - False Positive - NC001135.5:82150 - colored by Mapping Quality ('MQ<20')
 <img width="1036" height="625" alt="sample_a_fp" src="https://github.com/user-attachments/assets/9126c79f-a8e9-4b2b-9f1d-10972db39dc2" />
 >>> The reads mapped here show low mapping quality because the sequence is repetitive and the computer wasn't able to determine if the reads belonged here or elsewhere. It's not a mutation, just a misalignment.
 
 
->>> Sample B - False Negative - NC_001133.9:145210 -  
+Sample B - False Negative - NC_001133.9:145210 -  
 <img width="1182" height="759" alt="sample_b_fn" src="https://github.com/user-attachments/assets/d249eecc-5e4b-4cf1-8801-86c1932fd8b3" />
->>> Here we see very low read depth. There weren't enough reads for the sequencer to pick up the mutated allele and the pipeline missed it, leaving the VCF track blank. 
+Here we see very low read depth. There weren't enough reads for the sequencer to pick up the mutated allele and the pipeline missed it, leaving the VCF track blank. 
 
 
->>> Sample C - False Negative - NC_001135.5:84467
+ Sample C - False Negative - NC_001135.5:84467
 <img width="913" height="898" alt="sample_c_fn" src="https://github.com/user-attachments/assets/59d27caf-fbbd-4966-af5f-4d42b653b532" />
->>> Variant is present in the gentle filter track but missing from the stringent (strict) filter track becasue it read depth failed the strict DP>=10 cutoff. Perfect example of over-filtering false negative.                         
+ Variant is present in the gentle filter track but missing from the stringent (strict) filter track becasue it read depth failed the strict DP>=10 cutoff. Perfect example of over-filtering false negative.                         
 
 
->>> Sample D - False Positive - NC_001136.10:320110 - colored by read strand
+ Sample D - False Positive - NC_001136.10:320110 - colored by read strand
 <img width="927" height="626" alt="sample_d_fp" src="https://github.com/user-attachments/assets/9ca51e6d-2bee-41aa-8a67-7bc5541ce5b8" />
->>> A real biological mutation exists on both strands of the DNA double helix, so a true variant will show up on both forward (red) and reverse (blue) reads. Because this mismatched base only shows up on forward reads, it's just a sequencing glitch rather than a real mutation, which created a false positive.
+ A real biological mutation exists on both strands of the DNA double helix, so a true variant will show up on both forward (red) and reverse (blue) reads. Because this mismatched base only shows up on forward reads, it's just a sequencing glitch rather than a real mutation, which created a false positive.
 
 
 
