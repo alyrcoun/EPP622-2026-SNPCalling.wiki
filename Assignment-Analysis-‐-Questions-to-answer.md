@@ -1,7 +1,5 @@
-Minimum one paragraph each.
-
-> How did samples differ from each other in read count versus in read quality? Why does each matter for SNP calling?
->> Samples A, C, and D had high read coverage. Sample B had low coverage which caused it miss real mutations, creating false negatives. Even in samples A and D that had high coverage, quality issues like reads misaligning in repetitive regions or appearing on only one strand still occurred. These errors create false positives because misaligned reads bunching up in the wrong spot can look like true mutations. Checking both read count and quality helps verify if variants are real before moving on the to next step. 
+How did samples differ from each other in read count versus in read quality? Why does each matter for SNP calling?
+>> Samples A, C, and D had high read coverage. Sample B had low coverage which caused it miss real mutations, creating false negatives. Even in samples A and D that had high coverage, quality issues like reads misaligning in repetitive regions or appearing on only one strand still occured. These errors create false positives because misaligned reads bunching up in the wrong spot can look like true mutations. Checking both read count and quality helps verify if variants are real before moving on the to next step. 
 
 
 > What are the relative merits and drawbacks of filtering? Interpret the chart in step 6 in terms of the original quality issues, and how those yielded different outcomes. When is filtering a good idea vs when it is it a bad idea? Think specifically about false positives vs false negatives.
@@ -9,9 +7,27 @@ Minimum one paragraph each.
 
 > Pick **two false negatives** and **two false positives**, from any sample. For each, tell me the sample, tell me the chromosome and coordinate location, put in a screenshot of IGV or JBrowse, and explain the specific cause of the FN or FP call.
     Sample - Chromosome (NCBI): coordinate location
->>Sample A - False Positive - NC001135.5:82150 - colored by Mapping Quality ('MQ<20')
-<img width="1641" height="765" alt="sample_a_fp" src="https://github.com/user-attachments/assets/02f5ac99-3e36-417b-ac54-8134543cd1fe" />
->>>Alignment reads are light grey indicating low mapping quality.  
+
+>>> Sample A - False Positive - NC001135.5:82150 - colored by Mapping Quality ('MQ<20')
+<img width="1036" height="625" alt="sample_a_fp" src="https://github.com/user-attachments/assets/9126c79f-a8e9-4b2b-9f1d-10972db39dc2" />
+>>> The reads mapped here show low mapping quality because the sequence is repetitive and the computer wasn't able to determine if the reads belonged here or elsewhere. It's not a mutation, just a misalignment.
+
+
+>>> Sample B - False Negative - NC_001133.9:145210 -  
+<img width="1182" height="759" alt="sample_b_fn" src="https://github.com/user-attachments/assets/d249eecc-5e4b-4cf1-8801-86c1932fd8b3" />
+>>> Here we see very low read depth. There weren't enough reads for the sequencer to pick up the mutated allele and the pipeline missed it, leaving the VCF track blank. 
+
+
+>>> Sample C - False Negative - NC_001135.5:84467
+<img width="913" height="898" alt="sample_c_fn" src="https://github.com/user-attachments/assets/59d27caf-fbbd-4966-af5f-4d42b653b532" />
+>>> Variant is present in the gentle filter track but missing from the stringent (strict) filter track becasue it read depth failed the strict DP>=10 cutoff. Perfect example of over-filtering false negative.                         
+
+
+>>> Sample D - False Positive - NC_001136.10:320110 - colored by read strand
+<img width="927" height="626" alt="sample_d_fp" src="https://github.com/user-attachments/assets/9ca51e6d-2bee-41aa-8a67-7bc5541ce5b8" />
+>>> A real biological mutation exists on both strands of the DNA double helix, so a true variant will show up on both forward (red) and reverse (blue) reads. Because this mismatched base only shows up on forward reads, it's just a sequencing glitch rather than a real mutation, which created a false positive.
+
+
 
 ## AI Analysis - Pipeline Audit
 
@@ -40,4 +56,4 @@ Minimum one paragraph each.
 >> We learned how to check read quality and trimming with `fastp` which helped me notice the AI missed poly-G trimming. The AI used `bwa` instead of `bwa-mem2`. I noticed the AI used backwards filtering command because we learned `bcftools` filters in class.   
 
 > What is the value of learning about a computational genomics task before using AI for it — or is there none?
->> While AI is a great tool, it does make mistakes. If you don't know anything about computational genomics, you won't know how to pick out those mistakes. 
+>> While AI is a great tool, it does make mistakes. If you don't know anything about computational genomics, you won't know how to pick out those mistakes.  
